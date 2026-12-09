@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entries": [
+    {"name":"Firefox","packageName":"org.mozilla.firefox","apkmirrorUrl":"https://www.apkmirror.com/apk/mozilla/firefox/","category":"Tools","featured":true},
+    {"name":"Google Photos","packageName":"com.google.android.apps.photos","apkmirrorUrl":"https://www.apkmirror.com/apk/google-inc/photos/","category":"Media","featured":true},
+    {"name":"WhatsApp","packageName":"com.whatsapp","apkmirrorUrl":"https://www.apkmirror.com/apk/whatsapp-inc/whatsapp/","category":"Communication","featured":true},
+    {"name":"Google Maps","packageName":"com.google.android.apps.maps","apkmirrorUrl":"https://www.apkmirror.com/apk/google-inc/maps/","category":"Tools","featured":true},
+    {"name":"Telegram","packageName":"org.telegram.messenger","apkmirrorUrl":"https://www.apkmirror.com/apk/telegram-fz-llc/telegram/","category":"Communication"},
+    {"name":"Google Drive","packageName":"com.google.android.apps.docs","apkmirrorUrl":"https://www.apkmirror.com/apk/google-inc/drive/","category":"Productivity"},
+    {"name":"VLC","packageName":"org.videolan.vlc","apkmirrorUrl":"https://www.apkmirror.com/apk/videolabs/vlc/","category":"Media"},
+    {"name":"Chrome","packageName":"com.android.chrome","apkmirrorUrl":"https://www.apkmirror.com/apk/google-inc/chrome/","category":"Tools"},
+    {"name":"Pokémon GO","packageName":"com.nianticlabs.pokemongo","apkmirrorUrl":"https://www.apkmirror.com/apk/niantic-inc/pokemon-go/","category":"Games","featured":true},
+    {"name":"Roblox","packageName":"com.roblox.client","apkmirrorUrl":"https://www.apkmirror.com/apk/roblox-corporation/roblox/","category":"Games","featured":true},
+    {"name":"Candy Crush Saga","packageName":"com.king.candycrushsaga","apkmirrorUrl":"https://www.apkmirror.com/apk/king/candy-crush-saga/","category":"Games"}
+  ]
+}

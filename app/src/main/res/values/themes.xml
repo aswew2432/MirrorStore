@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.MirrorStore" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/launch_surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#4762B2</item>
+    </style>
+    <style name="Theme.MirrorStore.Confirmation" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <color name="launch_surface">#F9F9FF</color>
+    <color name="launcher_background">#303F80</color>
+</resources>
