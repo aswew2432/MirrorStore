@@ -14,7 +14,18 @@ MirrorStore is a native Android storefront for a catalog you control. Catalog en
 
 **Not affiliated with APKMirror or Google Play.** MirrorStore does not scrape, prefetch, or parse APKMirror pages. Searches open `https://www.apkmirror.com/?s=…` in the browser. In-app pages show **Powered by APKMirror** and **Open in browser**. WebView renders the site and its ads with no request interception, injected styles/scripts, or automated clicks. The normal HTTPS, Safe Browsing, and TLS protections remain enabled. MirrorStore contains no analytics; sites you visit may have their own cookies, ads, and privacy policies.
 
-## Get the APK and native screenshots
+## Native Android screenshots
+
+Captured from the actual debug build on an **Android 16 emulator** in [GitHub Actions run 48338281238](https://github.com/aswew2432/MirrorStore/actions/runs/48338281238). Select an image for the full-size PNG.
+
+<p align="center">
+  <a href="docs/assets/screenshots/app-home.png"><img src="docs/assets/screenshots/app-home.png" width="180" alt="Apps storefront"></a>
+  <a href="docs/assets/screenshots/app-detail.png"><img src="docs/assets/screenshots/app-detail.png" width="180" alt="Firefox app detail"></a>
+  <a href="docs/assets/screenshots/app-downloads.png"><img src="docs/assets/screenshots/app-downloads.png" width="180" alt="Downloads library"></a>
+  <a href="docs/assets/screenshots/app-settings.png"><img src="docs/assets/screenshots/app-settings.png" width="180" alt="Settings"></a>
+</p>
+
+## Get the APK
 
 1. Open the [Android workflow runs](https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml?query=branch%3Aarena%2F181d4415-mirrorstore) and select a completed run.
 2. Under **Artifacts**, download `mirrorstore-debug` for the APK and `mirrorstore-screenshots` for real PNG captures of the home, detail, Downloads, and Settings screens. Sign in to GitHub if prompted. The screenshots come from the **Android 16 emulator**, not the web mockup.
@@ -26,7 +37,7 @@ The Android workflow runs on app changes and pull requests, checks unit tests an
 
 The project site is in [`docs/`](docs/). The browser mockup lets you switch between Store, Detail, Downloads, and Settings and try the dark theme without an Android device. The sample APK and install flow in that mockup do not represent a download or installation.
 
-To publish the site with **GitHub Pages**, go to **Settings → Pages → Deploy from a branch**, select the branch containing this README, select **`/docs`**, then **Save**. To preview locally:
+To publish the site with **GitHub Pages**, open [Settings → Pages](https://github.com/aswew2432/MirrorStore/settings/pages), choose **Deploy from a branch**, select **`arena/181d4415-mirrorstore`** and **`/docs`**, then **Save**. The public URL will be `https://aswew2432.github.io/MirrorStore/`. To preview locally:
 
 ```sh
 python3 -m http.server 4173 --directory docs
