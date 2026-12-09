@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11121d">
+  <meta name="description" content="MirrorStore is a native Android storefront for your APKMirror bookmarks. Explore the mockup, get a GitHub Actions build, and see how the installer works.">
+  <meta property="og:title" content="MirrorStore — Your apps. Your mirror.">
+  <meta property="og:description" content="An independent Material You storefront for Android 8–16.">
+  <meta property="og:image" content="https://aswew2432.github.io/MirrorStore/assets/mirrorstore-mockup.png">
+  <title>MirrorStore — Your apps. Your mirror.</title>
+  <link rel="icon" href="assets/mirrorstore.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.4"/><rect x="14" y="4" width="6" height="6" rx="1.4"/><rect x="4" y="14" width="6" height="6" rx="1.4"/><rect x="14" y="14" width="6" height="6" rx="1.4"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 7h10c2 0 3 1.4 3.4 3l1.3 5c.6 2.6-2 4-3.8 2.3L15.5 15h-7l-2.4 2.3c-1.8 1.7-4.4.3-3.8-2.3l1.3-5C4 8.4 5 7 7 7Z"/><path d="M6.5 10v4m-2-2h4m7.5 0h.01m2.5-1.5h.01"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9Zm-1-4h18v4H3zM10 13h4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4 4"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5.5 20v-1.5a4 4 0 0 1 4-4h5a4 4 0 0 1 4 4V20"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7L12 2Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.4 5.8a4.9 4.9 0 0 0-7 0L12 7.2l-1.4-1.4a4.9 4.9 0 0 0-7 7l1.4 1.4L12 21l7-6.8 1.4-1.4a4.9 4.9 0 0 0 0-7Z"/></symbol>
+    <symbol id="i-detail" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 8.5h6M9 12h6m-6 3.5h3"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18 13 13 0 0 1 0-18Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 4.4-3.5 7.2-8 9-4.5-1.8-8-4.6-8-9V6l8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.6"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 6 5 6-5 6m8 0h6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5a1 1 0 0 0-1-1H6a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0m-17 4a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0m-4 4h.01"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 10v4M5 10h11v4H5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.85c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.1-1.45-1.1-1.45-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.72c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="assets/mirrorstore.svg" alt="" width="36" height="36">MirrorStore</a>
+      <nav class="site-nav" aria-label="Project">
+        <a href="#preview">Preview</a><a href="#features">Features</a><a href="#build">Build</a>
+      </nav>
+      <a class="git-link" href="https://github.com/aswew2432/MirrorStore/tree/arena/181d4415-mirrorstore"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span><svg class="icon git-arrow" aria-hidden="true"><use href="#i-out"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow hero-kicker"><span class="status-dot"></span> INDEPENDENT ANDROID STOREFRONT</div>
+        <h1 id="hero-title">Your apps.<br><span>Your mirror.</span></h1>
+        <p>Keep your favorite APKMirror links in a Material You storefront. Browse the real site, then review and install only the files you choose.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#preview">Try the mockup <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="button outline" href="#build"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg> Build the app</a>
+        </div>
+        <div class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> No scraping. No ad blocking. You stay in control.</div>
+      </div>
+      <div class="preview" id="preview" aria-labelledby="preview-name">
+        <div class="preview-frame">
+          <div class="frame-label eyebrow" id="preview-name"><span class="status-dot"></span> INTERACTIVE MOCKUP</div>
+          <div class="frame-meta eyebrow" id="frame-state">01 / 04</div>
+          <div class="stage-grid" aria-hidden="true"></div>
+          <div class="preview-interactive" hidden>
+            <div class="phone" aria-label="MirrorStore Android interface mockup">
+              <div class="phone-screen">
+                <div class="phone-status" aria-hidden="true">
+                  <span>9:41</span><i class="phone-camera"></i>
+                  <span class="status-icons"><svg class="icon"><use href="#i-wifi"/></svg><svg class="icon battery"><use href="#i-battery"/></svg></span>
+                </div>
+                <div class="phone-view" id="phone-view"></div>
+                <nav class="phone-nav" id="phone-nav" aria-label="Mock storefront tabs"></nav>
+                <div class="gesture" aria-hidden="true"><i></i></div>
+              </div>
+            </div>
+          </div>
+          <noscript><img class="preview-fallback" src="assets/mirrorstore-home-mockup.png" alt="MirrorStore home screen mockup"></noscript>
+          <div class="frame-bottom eyebrow"><span>UI STUDY</span><span>NOT A DEVICE CAPTURE</span></div>
+        </div>
+        <div class="preview-controls" role="group" aria-label="Choose a screen to preview" hidden>
+          <button type="button" data-view="apps" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-apps"/></svg> Store</button>
+          <button type="button" data-view="detail" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-detail"/></svg> Detail</button>
+          <button type="button" data-view="library" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Downloads</button>
+          <button type="button" data-view="settings" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg> Settings</button>
+        </div>
+      </div>
+    </section>
+    <div class="wrap specs" aria-label="Project specifications">
+      <div><span class="eyebrow">PLATFORM</span><strong>Android 8–16</strong></div>
+      <div><span class="eyebrow">INTERFACE</span><strong>Compose + Material 3</strong></div>
+      <div><span class="eyebrow">INSTALLATION</span><strong>User-confirmed APKs</strong></div>
+    </div>
+    <section class="wrap feature-section" id="features" aria-labelledby="features-title">
+      <span class="eyebrow section-kicker">THE MIRRORSTORE FLOW</span>
+      <h2 id="features-title">A storefront, <span>not a scraper.</span></h2>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-top"><span class="feature-icon iris"><svg class="icon" aria-hidden="true"><use href="#i-apps"/></svg></span><span class="eyebrow">01 / CURATE</span></div><h3>Keep a local catalog</h3><p>Add bookmarks, favorites, and notes. Import or export the catalog as JSON so you can bring it to another device.</p></article>
+        <article class="feature"><div class="feature-top"><span class="feature-icon sea"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span><span class="eyebrow">02 / BROWSE</span></div><h3>Use the actual website</h3><p>Search and browse APKMirror as it is, ads included. You pick the release and tap the download link yourself.</p></article>
+        <article class="feature"><div class="feature-top"><span class="feature-icon citrus"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="eyebrow">03 / INSTALL</span></div><h3>Review before installing</h3><p>Check APKs and split bundles for storage, SDK, ABI, and signing compatibility. Android asks you to confirm the install.</p></article>
+      </div>
+    </section>
+    <section class="wrap build-section" id="build" aria-labelledby="build-title">
+      <div class="build-panel">
+        <div>
+          <span class="eyebrow section-kicker">BUILT ON GITHUB</span>
+          <h2 id="build-title">Run it on Android.</h2>
+          <p>Get the debug APK from a successful GitHub Actions run. The emulator job captures real screenshots for the same build.</p>
+          <a class="button primary" href="https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml?query=branch%3Aarena%2F181d4415-mirrorstore">Open Actions builds <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="terminal">
+          <div class="terminal-header"><span><i></i><i></i><i></i></span><span>BUILD LOCALLY</span><button type="button" id="copy-command" aria-label="Copy build command" hidden><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button></div>
+          <pre><span class="prompt">$ </span><code id="build-command">./gradlew :app:assembleDebug</code></pre>
+          <p>JDK 17 · Android SDK 36</p>
+          <span class="visually-hidden" id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a class="brand" href="./"><img src="assets/mirrorstore.svg" width="30" height="30" alt="">MirrorStore</a>
+    <p>Independent project. Not affiliated with APKMirror or Google Play.</p>
+    <a class="footer-source" href="https://github.com/aswew2432/MirrorStore/tree/arena/181d4415-mirrorstore">Source and README <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+  </div></footer>
+</body>
+</html>

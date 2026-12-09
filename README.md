@@ -1,10 +1,40 @@
 # MirrorStore
 
+**Your apps. Your mirror.** A Material 3 storefront and user-confirmed APK installer for Android 8–16.
+
+[![Android build](https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml/badge.svg?branch=arena%2F181d4415-mirrorstore)](https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml?query=branch%3Aarena%2F181d4415-mirrorstore)
+
+[GitHub Actions builds](https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml?query=branch%3Aarena%2F181d4415-mirrorstore) · [Project page setup](#project-page-and-mockup) · [Android compatibility](#android-816-behavior)
+
+![MirrorStore project site showing the interactive Android storefront mockup](docs/assets/mirrorstore-mockup.png)
+
+*Design mockup. It does not download files or install apps and is not a device screenshot.*
+
 MirrorStore is a native Android storefront for a catalog you control. Catalog entries are bookmarks, not a copy of APKMirror's listings. Explore apps and games, save favorites and notes, browse APKMirror, and review downloaded APKs before handing them to Android's installer.
 
 **Not affiliated with APKMirror or Google Play.** MirrorStore does not scrape, prefetch, or parse APKMirror pages. Searches open `https://www.apkmirror.com/?s=…` in the browser. In-app pages show **Powered by APKMirror** and **Open in browser**. WebView renders the site and its ads with no request interception, injected styles/scripts, or automated clicks. The normal HTTPS, Safe Browsing, and TLS protections remain enabled. MirrorStore contains no analytics; sites you visit may have their own cookies, ads, and privacy policies.
 
-## Build and run
+## Get the APK and native screenshots
+
+1. Open the [Android workflow runs](https://github.com/aswew2432/MirrorStore/actions/workflows/android.yml?query=branch%3Aarena%2F181d4415-mirrorstore) and select a completed run.
+2. Under **Artifacts**, download `mirrorstore-debug` for the APK and `mirrorstore-screenshots` for real PNG captures of the home, detail, Downloads, and Settings screens. Sign in to GitHub if prompted. The screenshots come from the **Android 16 emulator**, not the web mockup.
+3. Unzip the APK artifact and run `adb install -r app-debug.apk`, or open the APK on your Android device and approve the system prompts.
+
+The Android workflow runs on app changes and pull requests, checks unit tests and lint, and verifies the minified release build. For screenshots on your own dedicated English-language emulator, run `tools/capture-screenshots.sh app/build/outputs/apk/debug/app-debug.apk ./device-screenshots`. The script opens local app screens only.
+
+## Project page and mockup
+
+The project site is in [`docs/`](docs/). The browser mockup lets you switch between Store, Detail, Downloads, and Settings and try the dark theme without an Android device. The sample APK and install flow in that mockup do not represent a download or installation.
+
+To publish the site with **GitHub Pages**, go to **Settings → Pages → Deploy from a branch**, select the branch containing this README, select **`/docs`**, then **Save**. To preview locally:
+
+```sh
+python3 -m http.server 4173 --directory docs
+```
+
+Open `http://localhost:4173`. The site has no build step, external fonts, or analytics.
+
+## Build and run locally
 
 Use JDK 17 and Android Studio with the **Android 16 SDK (API 36)**. The checked-in Gradle Wrapper uses Gradle 8.13. On a command line, install the SDK with Android Studio's SDK Manager or `sdkmanager 'platforms;android-36' 'build-tools;35.0.0'`, accept the SDK licenses, and set `ANDROID_HOME` (or `sdk.dir` in `local.properties`). Dependency resolution requires access to Gradle distributions, Google Maven, Maven Central, and the Gradle Plugin Portal.
 
